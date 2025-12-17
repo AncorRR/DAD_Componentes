@@ -1,0 +1,35 @@
+/*
+ * CSS para el Cuestionario.fxml
+ */
+
+.root {
+    /* Tu gradiente original */
+    -fx-background-color: linear-gradient(to bottom, #0B2F4A, #33658A);
+    /* Variable para el color del texto de los labels */
+    -fx-base-text-color: white; 
+}
+
+/* Labels */
+.label {
+    -fx-text-fill: -fx-base-text-color;
+    -fx-font-weight: bold;
+}
+
+/* Titulo grande */
+.label-titulo {
+    -fx-font-size: 24px;
+    -fx-text-fill: #E0E0E0; 
+}
+
+/* Clase para el modo noche */
+.modo-noche {
+    /* Fondo oscuro */
+    -fx-background-color: linear-gradient(to bottom, #000000, #1a1a1a);
+    /* Cambiamos el color de texto a gris */
+    -fx-base-text-color: #bbbbbb; 
+}
+
+/* Cuando el modo noche esta activo, oscurecemos tambien el panel interior */
+.modo-noche .panel-fondo {
+     -fx-background-color: #2b2b2b; 
+}

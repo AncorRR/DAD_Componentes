@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Rectangle?>
+<?import javafx.scene.text.Font?>
+<?import miscomponentes.CustomButton?>
+<?import miscomponentes.CustomCheck?>
+<?import miscomponentes.CustomRadio?>
+<?import miscomponentes.CustomToggle?>
+
+<AnchorPane id="AnchorPane" fx:id="rootPane" prefHeight="487.0" prefWidth="600.0" styleClass="mainFxmlClass" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/25" fx:controller="cuestionariofx.CuestionarioController">
+    <stylesheets>
+        <URL value="@cuestionario.css" />
+    </stylesheets>
+   <children>
+      <Label layoutX="134.0" layoutY="14.0" prefHeight="45.0" prefWidth="349.0" text="Cuestionario De Gustos" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="30.0" />
+         </font>
+      </Label>
+      <Separator layoutX="50.0" layoutY="52.0" prefHeight="14.0" prefWidth="501.0" />
+      <Rectangle arcHeight="5.0" arcWidth="5.0" fill="#7c7c7c" height="343.0" layoutX="66.0" layoutY="74.0" stroke="BLACK" strokeType="INSIDE" width="470.0" />
+      <Label layoutX="90.0" layoutY="87.0" text="Completa el siguiente formulario para conocer máas tus gustos:" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Separator layoutX="79.0" layoutY="107.0" prefHeight="14.0" prefWidth="443.0" />
+      <Label layoutX="199.0" layoutY="121.0" text="Elije al animal que prefieras:" textFill="WHITE">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <CustomButton fx:id="btnEnviar" layoutX="257.0" layoutY="424.0" onAction="#enviarFormulario" text="Enviar" />
+      <CustomRadio fx:id="radioGato" layoutX="118.0" layoutY="161.0" text="Gato" />
+      <CustomRadio fx:id="radioPerro" layoutX="268.0" layoutY="161.0" text="Perro" />
+      <CustomRadio fx:id="radioZorro" layoutX="426.0" layoutY="161.0" text="Zorro" />
+      <Separator layoutX="85.0" layoutY="193.0" prefHeight="14.0" prefWidth="429.0" />
+      <Label layoutX="171.0" layoutY="207.0" text="Selecciona los colores que te gusten:" textFill="WHITE">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <CustomCheck fx:id="checkAzul" layoutX="101.0" layoutY="244.0" text="Azul" textFill="WHITE" />
+      <CustomCheck fx:id="checkVerde" layoutX="248.0" layoutY="244.0" text="Verde" />
+      <CustomCheck fx:id="checkAmarillo" layoutX="395.0" layoutY="244.0" text="Amarillo" />
+      <CustomCheck fx:id="checkBlanco" layoutX="101.0" layoutY="284.0" text="Blanco" />
+      <CustomCheck fx:id="checkRojo" layoutX="248.0" layoutY="284.0" text="Rojo" />
+      <CustomCheck fx:id="checkNegro" layoutX="395.0" layoutY="284.0" text="Negro" />
+      <Separator layoutX="85.0" layoutY="316.0" prefHeight="14.0" prefWidth="429.0" />
+      <Label layoutX="182.0" layoutY="330.0" text="¿Prefieres modo Claro u Oscuro?" textFill="WHITE">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <CustomToggle fx:id="btnModo" layoutX="238.0" layoutY="365.0" onAction="#cambiarModo" text="Cambiar Modo" />
+   </children>
+</AnchorPane>
